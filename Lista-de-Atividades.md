@@ -1,12 +1,13 @@
 ## Fornecedores de Máquina
 
 * Faz o cadastro na plataforma, inserindo CPF, Nome completo, RG e dados financeiros; 
-* Faz o Cadastro do computador informando dados técnicos da máquina;
+* Faz o cadastro do computador informando dados técnicos da máquina;
  
 ## Usuários
 
-* Faz o cadastro na plataforma inserindo CPF, Nome completo, RG
+* Faz o cadastro na plataforma inserindo CPF, Nome completo, RG e formas de pagamento
 * Solicita um computador conforme a sua necessidade
+* Cancela uma solicitação
 
 ## NebulaTech
 
