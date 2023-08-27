@@ -5,7 +5,7 @@
  * [Membros](https://github.com/rodoraciotto/NebulaTech/wiki/Membros)
 
 ***
- * [Lista de atividades]()
+ * [Lista de atividades](https://github.com/rodoraciotto/NebulaTech/wiki/Lista-de-Atividades)
  * [Diagramas do negócio]()
  
 ***
