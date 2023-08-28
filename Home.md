@@ -1,1 +1,2 @@
-![Nós somos a NebulaTech](https://github.com/rodoraciotto/NebulaTech/blob/main/images/nebula.jpeg)
+![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/nebula.jpeg)
+Nós somos a NebulaTech
