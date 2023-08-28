@@ -6,7 +6,7 @@
 
 ***
  * [Lista de atividades](https://github.com/rodoraciotto/NebulaTech/wiki/Lista-de-Atividades)
- * [Diagramas do negócio]()
+ * [Diagramas do negócio](https://github.com/rodoraciotto/NebulaTech/wiki/Diagramas)
  
 ***
 
