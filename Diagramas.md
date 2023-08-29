@@ -10,4 +10,6 @@
 
 ## Solicitação de uma Máquina
 
+![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/diagramas/SelecionaMáquina.jpg)
+
 ## Avaliação
