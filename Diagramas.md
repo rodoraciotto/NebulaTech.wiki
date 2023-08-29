@@ -5,3 +5,5 @@
 ## Cadastrar Máquina
 
 ## Solicitação de uma Máquina
+
+## Avaliação
