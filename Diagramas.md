@@ -1,8 +1,10 @@
 ## Cadastro do Usuário
 
-![](https://github.com/rodoraciotto/NebulaTech/blob/images/diagramas/CadastroForndecedor.jpg)
+
 
 ## Cadastro do Fornecedor
+
+![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/diagramas/CadastroForndecedor.jpg)
 
 ## Cadastrar Máquina
 
