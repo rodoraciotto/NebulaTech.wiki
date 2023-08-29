@@ -7,6 +7,7 @@
 
 * Faz o cadastro na plataforma inserindo CPF, Nome completo, RG e formas de pagamento
 * Solicita um computador conforme a sua necessidade
+* Faz o pagamento
 * Cancela uma solicitação
 
 ## NebulaTech
