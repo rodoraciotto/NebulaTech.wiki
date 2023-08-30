@@ -8,8 +8,17 @@
 
 ## Cadastrar Máquina
 
+![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/diagramas/CadastroMáquina.svg)
+
 ## Solicitação de uma Máquina
 
 ![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/diagramas/SelecionaMáquina.jpg)
 
 ## Avaliação
+
+O usuário avalia a máquina, enquanto o fornecedor avalia o cliente
+
+![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/diagramas/AvaliaCliente.svg)
+
+![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/diagramas/AvaliaMáquina.svg)
+
