@@ -1,8 +1,8 @@
 ## Fornecedores de Máquina
 
 * Faz o cadastro na plataforma, inserindo CPF, Nome completo, RG e dados financeiros; 
-* Faz o cadastro do computador informando dados técnicos e fotos da máquina;
-* Informa disponibilidade da máquina;
+* Faz o cadastro do computador informando dados técnicos, informa disponibilidade e fotos da máquina;
+* Altera a disponibilidade da máquina;
 * Avalia Usuário
  
 ## Usuários
