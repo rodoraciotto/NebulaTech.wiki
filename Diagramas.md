@@ -16,7 +16,7 @@
 
 ## Solicitação de uma Máquina
 
-![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/diagramas/SelecionaMáquina.jpg)
+![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/diagramas/SelecionaMáquina.svg)
 
 ## Agendamento de uma Máquina
 
