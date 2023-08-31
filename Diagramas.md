@@ -10,9 +10,17 @@
 
 ![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/diagramas/CadastroMáquina.svg)
 
+## Disponibilidade da Máquina
+
+
+
 ## Solicitação de uma Máquina
 
 ![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/diagramas/SelecionaMáquina.jpg)
+
+## Agendamento de uma Máquina
+
+
 
 ## Avaliação
 
