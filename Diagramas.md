@@ -1,6 +1,6 @@
 ## Cadastro do Usuário
 
-![](https://github.com/rodoraciotto/NebulaTech/tree/main/images/diagramas/CadastroUser.jpg)
+![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/diagramas/CadastroUser.jpg)
 
 ## Cadastro do Fornecedor
 
