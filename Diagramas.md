@@ -18,8 +18,11 @@
 
 ![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/diagramas/SelecionaMáquina.svg)
 
-## Agendamento de uma Máquina
+## Cancelar agendamento 
 
+
+
+## Editar agendamento
 
 
 ## Avaliação
