@@ -12,7 +12,7 @@
 
 ## Disponibilidade da Máquina
 
-
+![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/diagramas/DispoMáquina.svg)
 
 ## Solicitação de uma Máquina
 
@@ -20,10 +20,11 @@
 
 ## Cancelar agendamento 
 
-
+![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/diagramas/CancelaAgenda.svg)
 
 ## Editar agendamento
 
+![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/diagramas/EditaAgenda.svg)
 
 ## Avaliação
 
