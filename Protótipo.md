@@ -10,7 +10,7 @@ Tela inicial do aplicativo, feita por Rodrigo
 
 ## Cadastro de Usuário 
 
-![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/cadastro.png)
+![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/cadastrouser.png)
 
 ## Cadastro de Máquina
 
