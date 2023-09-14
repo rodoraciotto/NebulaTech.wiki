@@ -8,14 +8,29 @@ Tela inicial do aplicativo, feita por Rodrigo
 
 # Protótipos feitos por Gabriel de Souza Scopel
 
-## Cadastro de usuário 
+## Cadastro de Usuário 
 
 ![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/cadastro.png)
 
 ## Cadastro de Máquina
 
+![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/maquinacadastra.png)
+![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/cadastromaq.png)
+
+## Edição de Máquina
+
+![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/editmaquina.png)
 
 # Protótipos feitos por Murilo Carvalho Povoa da Silva
+
+## Sólicitação de Máquina
+
+![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/solicita.png)
+![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/máquinasDisp.png)
+![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/pagamento.png)
+![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/tela.png)
+
+
 # Protótipos feitos por Rodrigo Moreira Doraciotto
 
 ## Editar Agendamento
