@@ -28,7 +28,7 @@ Tela inicial do aplicativo, feita por Rodrigo
 ![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/solicita.png)
 ![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/máquinasDisp.png)
 ![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/pagamento.png)
-![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/tela.png)
+![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/tela1.png)
 
 
 # Protótipos feitos por Rodrigo Moreira Doraciotto
