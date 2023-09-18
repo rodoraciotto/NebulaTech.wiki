@@ -4,6 +4,8 @@
 ![aguardaF.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/aguardaF.png)
 
 ## Depois de editar o agendamento, ele deverá aguardar a resposta do fornecedor da máquina (recebida como notificação)
+* ### Notificação do Fornecedor
+![agendaForn.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/agendaForn.png)
 * ### Caso seja aceito
 ![aprovaagenda.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/aprovaagenda.png)
 * ### Caso seja recusado
