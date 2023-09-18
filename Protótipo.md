@@ -12,9 +12,9 @@
 
 ## Protótipos feitos por Rodrigo Moreira Doraciotto
 
- * ### [Editar Agendamento]()
- * ### [Canecela Agendamento]()
- * ### [Pagina Principal]()
+ * ### [Editar Agendamento](https://github.com/rodoraciotto/NebulaTech/wiki/Edita-Agendamento)
+ * ### [Canecela Agendamento](https://github.com/rodoraciotto/NebulaTech/wiki/Cancela-Agendamento)
+ * ### [Pagina Principal](https://github.com/rodoraciotto/NebulaTech/wiki/P%C3%A1gina-Principal)
 
 
 
