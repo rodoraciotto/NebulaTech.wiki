@@ -1,8 +1,8 @@
 ## Protótipos feitos por Gabriel de Souza Scopel
 
- * ### [Cadastro de Usuário]()
- * ### [Cadastro de Máquina]()
- * ### [Edição de Máquina]()
+ * ### [Cadastro de Usuário](https://github.com/rodoraciotto/NebulaTech/wiki/Cadastro-de-Usu%C3%A1rio)
+ * ### [Cadastro de Máquina](https://github.com/rodoraciotto/NebulaTech/wiki/Cadastro-de-M%C3%A1quina)
+ * ### [Edição de Máquina](https://github.com/rodoraciotto/NebulaTech/wiki/Edita-M%C3%A1quina)
 
 ## Protótipos feitos por Murilo Carvalho Povoa da Silva
 
