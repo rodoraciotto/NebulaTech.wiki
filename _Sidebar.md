@@ -13,6 +13,7 @@
 
 ***
  * [Caso de Uso](https://github.com/rodoraciotto/NebulaTech/wiki/Casos-de-Uso)
+ * [Dicionário de Dados](https://github.com/rodoraciotto/NebulaTech/wiki/Dicion%C3%A1rio-de-Dados)
 ***
 Em Breve
 ***
