@@ -12,5 +12,5 @@
  * [Protótipos](https://github.com/rodoraciotto/NebulaTech/wiki/Prot%C3%B3tipo)
 
 ***
- EM BREVE
+ * [Caso de Uso](https://github.com/rodoraciotto/NebulaTech/wiki/Casos-de-Uso)
 ***
