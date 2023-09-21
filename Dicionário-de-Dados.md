@@ -10,7 +10,7 @@
 | Caso  | Processo | Ator | Descrição |
 | ------------- | ------------- | ------------- | ------------- |
 | CSU 001 | Cadastro | Cliente/Fornecedor | Os autores se cadastram na plataforma para que possam utilizar seus serviços |
-| CSU 002 | Agendamento | Cliente | O cliente solicita as máquinas disponíveis e faz um agendamento da que mais lhe agrada |
+| CSU 002 | Solicitação | Cliente | O cliente solicita as máquinas disponíveis em uma determinada data e horário para que possa ser utilizada |
 | CSU 003 | Avalia Cliente  | Fornecedor  | O fornecedor avalia o cliente que utilizou sua máquina |
 | CSU 004 | Pagamento  | Cliente | O cliente efetua o pagamento necessário para utilização da máquina |
 | CSU 005 | Avaliação Máquina  | Cliente | O cliente da uma nota para a máquina que utilizou |
