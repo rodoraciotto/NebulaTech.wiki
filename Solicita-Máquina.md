@@ -4,13 +4,13 @@
 ![aguarda.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/aguardaSoliC.png)
 
 ## O Usuário deverá aguardar a resposta da solicitação do fornecedor da máquina
-* ## Notificação do Fornecedor
+* ### Notificação do Fornecedor
 ![confisolicita.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/confisolicita.png)
 
-* ## Caso seja rejeitado
+* ### Caso seja rejeitado
 ![solicitaNegado.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/solicitaNegado.png)
 
-* ## Caso seja aceito ele prosegue para o pagamento e logo depois para o uso da máquina
+* ### Caso seja aceito ele prosegue para o pagamento e logo depois para o uso da máquina
 ![solicitaAprovado.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/solicitaAprovado.png)
 ![pagamento.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/pagamento.png)
 ![tela1.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/tela1.png)
