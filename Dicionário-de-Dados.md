@@ -16,6 +16,6 @@
 | CSU 005 | Avaliação Máquina  | Cliente | O cliente da uma nota para a máquina que utilizou |
 | CSU 006 | Disponibilidade da Máquina | Fornecedor | O fornecedor informa quais horários a máquina estará disponível para uso externo |
 | CSU 007 | Cadastrar Máquina | Fornecedor | O Fornecedor cadastra uma máquina que poderá ser solicitada por um usuário |
-| CSU 008 | Cancelar Agendamento  | Cliente | O cliente pode pedir um cancelamento de agendamento feito previamente, no qual a será avaliado e, caso seja efetuado, o cancelamento será efetuado e o cliente será ressarcido |
+| CSU 008 | Cancelar Agendamento  | Cliente | O cliente pode pedir um cancelamento de agendamento feito previamente, no qual a será avaliado e, caso seja efetuado o cancelamento, o cliente será ressarcido |
 | CSU 009 | Editar Agendamento  | Cliente | O cliente pode editar um agendamento feito previamente, no qual o fornecedor deverá concordar com a edição |
 
