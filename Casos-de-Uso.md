@@ -1,3 +1,3 @@
-## Diagrama de Caso de Uso:
+# Diagrama de Caso de Uso
 
 ![CasosDeUso.jpeg](https://github.com/rodoraciotto/NebulaTech/blob/main/images/CDU.jpeg)
