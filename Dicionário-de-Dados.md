@@ -1,5 +1,3 @@
-# Dicionário de Dados
-
 ## Atores do Sistema
 
 | Ator  | Descrição |
