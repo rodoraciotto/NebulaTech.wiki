@@ -2,6 +2,7 @@
 
 * Faz o cadastro na plataforma, inserindo CPF, Nome completo e dados financeiros; 
 * Faz o cadastro do computador informando dados técnicos, informa disponibilidade e fotos da máquina;
+* Edita a máquina cadastrada
 * Altera a disponibilidade da máquina;
 * Avalia Usuário
  
