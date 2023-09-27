@@ -10,6 +10,10 @@
 
 ![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/diagramas/CadastroMáquina.svg)
 
+## Editar Máquina
+
+![editarMaq.svg](https://github.com/rodoraciotto/NebulaTech/blob/main/images/diagramas/editarMaq.svg)
+
 ## Disponibilidade da Máquina
 
 ![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/diagramas/DispoMáquina.svg)
