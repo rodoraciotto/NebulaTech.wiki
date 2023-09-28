@@ -10,15 +10,15 @@
  
 ***
  * [Protótipos](https://github.com/rodoraciotto/NebulaTech/wiki/Prot%C3%B3tipo)
- * Gabriel de Souza Scopel
+ Gabriel de Souza Scopel
     * [Cadastro de Usuário](https://github.com/rodoraciotto/NebulaTech/wiki/Cadastro-de-Usu%C3%A1rio)
     * [Cadastro de Máquina](https://github.com/rodoraciotto/NebulaTech/wiki/Cadastro-de-M%C3%A1quina)
     * [Edição de Máquina](https://github.com/rodoraciotto/NebulaTech/wiki/Edita-M%C3%A1quina)
- * Murilo Carvalho Povoa
+ Murilo Carvalho Povoa
     * [Sólicitação de Máquina](https://github.com/rodoraciotto/NebulaTech/wiki/Solicita-M%C3%A1quina)
     * [Avalia Máquina](https://github.com/rodoraciotto/NebulaTech/wiki/Avalia-M%C3%A1quina)
     * [Avalia Usuário](https://github.com/rodoraciotto/NebulaTech/wiki/Avalia-Usu%C3%A1rio)
- * Rodrigo Moreira Doraciotto
+ Rodrigo Moreira Doraciotto
     * [Editar Agendamento](https://github.com/rodoraciotto/NebulaTech/wiki/Edita-Agendamento)
     * [Canecela Agendamento](https://github.com/rodoraciotto/NebulaTech/wiki/Cancela-Agendamento)
     * [Diponibilidade da Máquina](https://github.com/rodoraciotto/NebulaTech/wiki/Disponibilidade-da-M%C3%A1quina) 
