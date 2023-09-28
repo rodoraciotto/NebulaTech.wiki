@@ -14,7 +14,7 @@
 
  * ### [Editar Agendamento](https://github.com/rodoraciotto/NebulaTech/wiki/Edita-Agendamento)
  * ### [Canecela Agendamento](https://github.com/rodoraciotto/NebulaTech/wiki/Cancela-Agendamento)
- * ### [Diponibilidade da Máquina]()
+ * ### [Diponibilidade da Máquina](https://github.com/rodoraciotto/NebulaTech/wiki/Disponibilidade-da-M%C3%A1quina)
  * ### [Pagina Principal](https://github.com/rodoraciotto/NebulaTech/wiki/P%C3%A1gina-Principal)
 
 
