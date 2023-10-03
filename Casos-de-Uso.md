@@ -1,3 +1,3 @@
 # Diagrama de Caso de Uso
 
-![CSU2.jpeg](https://github.com/rodoraciotto/NebulaTech/blob/main/images/CSU2.jpeg)
+![CDU2.jpeg](https://github.com/rodoraciotto/NebulaTech/blob/main/images/CDU2.jpeg)
