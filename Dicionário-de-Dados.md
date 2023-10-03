@@ -12,7 +12,7 @@
 | CSU 001 | Cadastro | Cliente/Fornecedor | Os autores se cadastram na plataforma para que possam utilizar seus serviços |
 | CSU 002 | Solicitação | Cliente | O cliente solicita as máquinas disponíveis em uma determinada data e horário para que possa ser utilizada |
 | CSU 003 | Avalia Cliente  | Fornecedor  | O fornecedor avalia o cliente que utilizou sua máquina |
-| CSU 004 | Pagamento  | Cliente | O cliente efetua o pagamento necessário para utilização da máquina |
+| CSU 004 | Ediçao de Máquina  | Fornecedor | O Fornecedor edita as configurações de máquinas já cadastradas |
 | CSU 005 | Avaliação Máquina  | Cliente | O cliente da uma nota para a máquina que utilizou |
 | CSU 006 | Disponibilidade da Máquina | Fornecedor | O fornecedor informa quais horários a máquina estará disponível para uso externo |
 | CSU 007 | Cadastrar Máquina | Fornecedor | O Fornecedor cadastra uma máquina que poderá ser solicitada por um usuário |
