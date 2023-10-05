@@ -2,7 +2,7 @@ Aluno: Rodrigo Moreira Doracaiotto
 RA: 22.221.022-1
 ***
 | CSU 001 | Gerenciar agendamentos |
-| ------------- | ------------- |
+| :-------------: | :-------------: |
 | Atores | Cliente |
 | Sumário |  Processo de um Cliente verificar agendamentos feitos |
 | Pré-Condições |  Cliente deve estar logado e ter feito alguma solicitação que ainda não foi concluida |
