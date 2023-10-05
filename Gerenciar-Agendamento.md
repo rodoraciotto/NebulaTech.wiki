@@ -11,7 +11,7 @@ RA: 22.221.022-1
 ## Fluxo Principal
 <PRE>
 1. O Cliente acessa opção de "Agendamento" no sistema do aplicativo.
-2. O Sistema apresenta uma lista das solicitações feitas, mas não concluidas, possuindo data e horário do agendamento, máquian que será utilizada e informações da mesma.
+2. O Sistema apresenta uma lista das solicitações feitas, mas não concluidas, possuindo data e horário do agendamento, máquina que será utilizada e informações da mesma.
 3. O Sistema permite que o cliente cancela ou reagende a solicitação nas opções.
 4. Caso o Cliente queira reagendar a solicitação, ele deverá clicar no ícone de lápis do agendamento
 5. O Sistema verificará a disponibilidade da máquina para o cliente escolher uma nova data e um novo horário, o novo agendamento precisa ser confirmado pelo Fornecedor da máquina.
