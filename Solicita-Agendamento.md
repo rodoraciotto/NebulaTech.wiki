@@ -10,7 +10,7 @@
 * ### Caso seja rejeitado
 ![solicitaNegado.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/solicitaNegado.png)
 
-* ### Caso seja aceito ele prosegue para o pagamento e logo depois para o uso da máquina
+* ### Caso seja aceito ele prosegue para o pagamento, logo depois notifica o cliente e o fornecedor sobre o agendamento feito
 ![solicitaAprovado.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/solicitaAprovado.png)
 ![pagamento.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/pagamento.png)
 ![agendamento1.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/agendamento1.png)
