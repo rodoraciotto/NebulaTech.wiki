@@ -10,11 +10,11 @@
 * ### Caso seja rejeitado
 ![solicitaNegado.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/solicitaNegado.png)
 
-* ### Caso seja aceito ele prosegue para o pagamento, logo depois notifica o cliente e o fornecedor sobre o agendamento feito
+* ### Caso seja aceito ele prosegue para o pagamento, logo depois o cliente recebe a confirmação e o fornecedor é notificado sobre o agendamento feito
 ![solicitaAprovado.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/solicitaAprovado.png)
 ![pagamento.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/pagamento.png)
 
-### Notificação do Cliente
+### Confirmação do Cliente
 ![AgendaFeita.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/AgendaFeita.png)
 ### Notificação do Fornecedor
 ![solicitaForn.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/solicitaForn.png)
