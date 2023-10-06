@@ -1,5 +1,6 @@
 ## Protótipos feitos por Gabriel de Souza Scopel
 
+ * ### [Uso de Máquina](https://github.com/rodoraciotto/NebulaTech/wiki/Uso-de-M%C3%A1quina)
  * ### [Cadastro de Usuário](https://github.com/rodoraciotto/NebulaTech/wiki/Cadastro-de-Usu%C3%A1rio)
  * ### [Cadastro de Máquina](https://github.com/rodoraciotto/NebulaTech/wiki/Cadastro-de-M%C3%A1quina)
  * ### [Edição de Máquina](https://github.com/rodoraciotto/NebulaTech/wiki/Edita-M%C3%A1quina)
