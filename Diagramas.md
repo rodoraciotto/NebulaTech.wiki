@@ -22,6 +22,10 @@
 
 ![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/diagramas/SolicitarAgenda.svg)
 
+## Processo de uso da máquina
+
+![RealizaAgenda.svg](https://github.com/rodoraciotto/NebulaTech/blob/main/images/diagramas/RealizaAgenda.svg)
+
 ## Cancelar agendamento 
 
 ![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/diagramas/CancelaAgenda.svg)
