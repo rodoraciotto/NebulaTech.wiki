@@ -15,7 +15,7 @@
     * [Cadastro de Máquina](https://github.com/rodoraciotto/NebulaTech/wiki/Cadastro-de-M%C3%A1quina)
     * [Edição de Máquina](https://github.com/rodoraciotto/NebulaTech/wiki/Edita-M%C3%A1quina)
  * Murilo Carvalho Povoa
-    * [Sólicitação de Máquina](https://github.com/rodoraciotto/NebulaTech/wiki/Solicita-M%C3%A1quina)
+    * [Sólicitação de Agendamento](https://github.com/rodoraciotto/NebulaTech/wiki/Solicita-Agendamento)
     * [Avalia Máquina](https://github.com/rodoraciotto/NebulaTech/wiki/Avalia-M%C3%A1quina)
     * [Avalia Usuário](https://github.com/rodoraciotto/NebulaTech/wiki/Avalia-Usu%C3%A1rio)
  * Rodrigo Moreira Doraciotto
