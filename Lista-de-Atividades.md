@@ -10,7 +10,7 @@
 
 * Faz o cadastro na plataforma inserindo CPF, Nome completo e formas de pagamento
 * Solicita Agendamento da máquina
-* Realiza Agendamento
+* Usa a Máquina
 * Faz o pagamento
 * Avalia a Máquina
 
