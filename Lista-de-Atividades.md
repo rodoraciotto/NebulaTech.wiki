@@ -9,8 +9,8 @@
 ## Usuários
 
 * Faz o cadastro na plataforma inserindo CPF, Nome completo e formas de pagamento
-* Solicita um computador conforme a sua necessidade
-* Agendamento da máquina
+* Solicita Agendamento da máquina
+* Usa máquina agendada
 * Faz o pagamento
 * Avalia a Máquina
 
