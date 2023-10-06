@@ -13,6 +13,6 @@
 * ### Caso seja aceito ele prosegue para o pagamento e logo depois para o uso da máquina
 ![solicitaAprovado.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/solicitaAprovado.png)
 ![pagamento.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/pagamento.png)
-![tela1.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/tela1.png)
+![agendamento1.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/agendamento1.png)
 
 
