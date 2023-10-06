@@ -1,5 +1,5 @@
 ![home.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/home.png)
-![agendamento.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/agendamento.png)
+![agendamento1.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/agendamento1.png)
 ![editagenda.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/editagenda.png)
 ![aguardaF.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/aguardaF.png)
 
