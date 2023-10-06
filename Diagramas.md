@@ -20,7 +20,7 @@
 
 ## Solicitação de Agendamento
 
-![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/diagramas/SolicitarAgenda1.svg)
+![SelecionaMáquina1.svg](https://github.com/rodoraciotto/NebulaTech/blob/main/images/diagramas/SelecionaM%C3%A1quina1.svg)
 
 ## Processo de uso da máquina
 
