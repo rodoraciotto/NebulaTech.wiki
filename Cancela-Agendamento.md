@@ -1,5 +1,5 @@
 ![home.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/home.png)
-![agendamento.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/agendamento.png)
+![agendamento1.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/agendamento1.png)
 ![cancelagenda.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/cancelagenda.png)
 ![aguardaC.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/aguardaC.png)
 ## Depois da NebulaTech analisar o pedido o usuário receberá um aviso e o retorno do seu dinheiro
