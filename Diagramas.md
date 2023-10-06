@@ -18,9 +18,9 @@
 
 ![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/diagramas/DispoMáquina.svg)
 
-## Solicitação de uma Máquina
+## Solicitação de Agendamento
 
-![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/diagramas/SelecionaMáquina.svg)
+![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/diagramas/SolicitarAgenda.svg)
 
 ## Cancelar agendamento 
 
