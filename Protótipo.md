@@ -6,7 +6,7 @@
 
 ## Protótipos feitos por Murilo Carvalho Povoa da Silva
 
- * ### [Sólicitação de Máquina](https://github.com/rodoraciotto/NebulaTech/wiki/Solicita-M%C3%A1quina)
+ * ### [Sólicitação de Agendamento](https://github.com/rodoraciotto/NebulaTech/wiki/Solicita-Agendamento)
  * ### [Avalia Máquina](https://github.com/rodoraciotto/NebulaTech/wiki/Avalia-M%C3%A1quina)
  * ### [Avalia Usuário](https://github.com/rodoraciotto/NebulaTech/wiki/Avalia-Usu%C3%A1rio)
 
