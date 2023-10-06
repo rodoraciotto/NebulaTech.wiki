@@ -15,7 +15,6 @@
     * [Cadastro de Usuário](https://github.com/rodoraciotto/NebulaTech/wiki/Cadastro-de-Usu%C3%A1rio)
     * [Cadastro de Máquina](https://github.com/rodoraciotto/NebulaTech/wiki/Cadastro-de-M%C3%A1quina)
     * [Diponibilidade da Máquina](https://github.com/rodoraciotto/NebulaTech/wiki/Disponibilidade-da-M%C3%A1quina) 
-
  * Murilo Carvalho Povoa
     * [Sólicitação de Agendamento](https://github.com/rodoraciotto/NebulaTech/wiki/Solicita-Agendamento)
     * [Avalia Máquina](https://github.com/rodoraciotto/NebulaTech/wiki/Avalia-M%C3%A1quina)
@@ -25,7 +24,6 @@
     * [Canecela Agendamento](https://github.com/rodoraciotto/NebulaTech/wiki/Cancela-Agendamento)
     * [Edição de Máquina](https://github.com/rodoraciotto/NebulaTech/wiki/Edita-M%C3%A1quina)
     * [Pagina Principal](https://github.com/rodoraciotto/NebulaTech/wiki/P%C3%A1gina-Principal)
-
 ***
  * [Caso de Uso](https://github.com/rodoraciotto/NebulaTech/wiki/Casos-de-Uso)
  * [Dicionário de Dados](https://github.com/rodoraciotto/NebulaTech/wiki/Dicion%C3%A1rio-de-Dados)
