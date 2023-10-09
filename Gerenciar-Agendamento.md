@@ -21,13 +21,8 @@ RA: 22.221.022-1
 </PRE>
 ## Fluxo Alternativo
 <PRE>
-5.1 Caso o Fornecedor confirme a nova data e horário, o sistema irá remarcar a solicitação com a nova data e a data anterior ficará disponível novamente. Os usuários são notificados após a alteração do agendamento via aplicativo e e-mail
-5.2 Caso o Fornecedor não aceite o reagendamento, o sistema irá manter a data e horário iniciais e notificará o Cliente sobre a não alteração do agendamento
-
-7.1 Caso o Sistema confirme o pedido de cancelamento, o agendamento será desfeito e os usuários serão notificados sobre o cancelamento. E o Cliente receberá um reembolso
-7.2 Caso o sistema negue o pedido de cancelamento, o agendamento não será desfeito e o Cliente será notificado sobre o negação do cancelamento
-
 </PRE>
 ## Fluxo de Exceção
 <PRE>
+2.1 Se ele não tiver agendado nenhuma máquina, o sistema irá avisar que ele não possui agendamentos para serem gerenciados
 </PRE>
