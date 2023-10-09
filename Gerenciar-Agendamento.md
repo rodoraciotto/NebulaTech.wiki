@@ -5,7 +5,7 @@ RA: 22.221.022-1
 | :--: | :--: |
 | Atores | Cliente |
 | Sumário |  Processo de um Cliente verificar agendamentos feitos |
-| Pré-Condições |  Cliente deve estar logado e ter feito alguma solicitação que ainda não foi concluida |
+| Pré-Condições |  Cliente deve estar logado e ter feito alguma solicitação de agendamento que ainda não foi realizada |
 | Pós-Condições | Os Agendamentos podem ser reagendados, sob aprovação do Fornecedor, e cancelados, sob aprovação da NebulaTech. Qualquer alteração será notificada aos Usuários |
 
 ## Fluxo Principal
