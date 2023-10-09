@@ -13,10 +13,8 @@ RA: 22.221.022-1
 1. O Cliente acessa opção de "Agendamento" no sistema do aplicativo.
 2. O Sistema apresenta uma lista das solicitações feitas, mas não concluidas, possuindo data e horário do agendamento, máquina que será utilizada e informações da mesma.
 3. O Sistema permite que o cliente cancela ou reagende a solicitação nas opções.
-4. Caso o Cliente queira reagendar a solicitação, ele deverá clicar no ícone de lápis do agendamento
-5. O Sistema verificará a disponibilidade da máquina para o cliente escolher uma nova data e um novo horário, o novo agendamento precisa ser confirmado pelo Fornecedor da máquina.
-6. Caso o Cliente queira cancelar um agendamento, ele deverá clicar no icone "x" do agendamento
-7. O Cliente informa o motivo do cancelamento, com isso o sistema deverá verificar o pedido de cancelamento. 
+4. Caso o Cliente reagende uma solicitação, a máquina ficará agendada na nova data e horário e o horário antigo da máquina ficará disponível para novos agendamentos
+6. Caso o Cliente cancele um agendamento, a máquina ficará disponível para novos agendamentos no horário cancelado e o cliente recebe uma aprte do valor como reembolso. 
 
 </PRE>
 ## Fluxo Alternativo
