@@ -1,4 +1,5 @@
 ![home.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/home.png)
+## Para cancelar um agendamento, basta clicar no icone vermelho 'X' na máquina na qual deseja-se cancelar
 ![agendamento1.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/agendamento1.png)
 ![cancelagenda.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/cancelagenda.png)
 ![aguardaC.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/aguardaC.png)
