@@ -5,30 +5,35 @@ RA: 22.221.026-2
 | CSU | Uso da Máquina |
 | --- | --- |
 | Atores | Cliente |
-| Sumário | Fornecedor possui é informado os horários em que sua máquina está "alugada" para uso remoto e é notificado quando o cliente começa e termina de usa-la |
-| Pré-Condições | O fornecedor já deve ter cadastrado e ter cadastrado uma máquina  |
-| Pós-Condições | O cliente conseguirá usufruir remotamente da máquina do fornecedor |
+| Sumário | O cliente irá realizar o uso de uma máquina agendada|
+| Pré-Condições | O cliente deve estar cadastrado na plataforma, e ter solicitado um agendamento de uma máquina|
+| Pós-Condições | O cliente avalia a máquina e o fornecedor recebe o pagamento |
 
 
 ## Fluxo Principal
 <PRE>
-1. O fornecedor está autenticado no sistema.
-2. O sistema exibe uma lista de máquinas que estão reservadas
-3. O sistema notifica o fornecedor quando a máquina selecionada é iniciada por um cliente
-4. O sistema notifica o fornecedor quando a máquina selecionada é encerrada pelo cliente
+1. O cliente acessa os seus agendamentos
+2. O cliente clica para usar a máquina
+3. O sistema notifica o fornecedor sobre o começo do uso da máquina agendada
+4. O cliente usa a máquina até o horário final do seu agendamento
+5. O cliente finaliza o uso da máquina
+6. O sistema notifica o fornecedor do fim do uso da máquina
+7. O sistema irá enviar o pagamento ao fornecedor da máquina
+8. O sistema deixa a máquina disponível para o próximo agendamento 
 </PRE>
 
-## Fluxo Alternativo (Sem reservas ativas)
+## Fluxo Alternativo ()
 <PRE>
-1. Se não houver reservas ativas para as máquinas do fornecedor
--Nenhuma máquina deve aparecer como reservada para que assim o fornecedor perceba que não há reserva em suas máquinas
+4.1 Caso o cliente finalize o uso da máquina antes do horário final
+4.2 O cliente finaliza o uso da máquina antes do horário final
+4.3 O sistema notifica o fornecedor sobre o fim do uso da máquina 
+4.4 O sistema irá enviar o pagamento ao fornecedor da máquina
+4.5 O sistema deixa a máquina disponível para o próximo agendamento 
 
 </PRE>
 
 ## Fluxo de Exceção
 <PRE>
-1. Erro de notificação:
--A máquina que está sendo alugada não pode ser acessada pelo fornecedor
--O sistema tenta notificar o fornecedor novamente após um período
-
+2.1 Caso o cliente tente acessar uma máquina em um horário diferente do agendamento
+2.2 o sistema informará que a máquina ainda não está disponivel para uso, pois não chegou a data do agendamento
 </PRE>
