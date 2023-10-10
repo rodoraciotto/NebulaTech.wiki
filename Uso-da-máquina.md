@@ -3,7 +3,7 @@ RA: 22.221.026-2
 ***
 
 | CSU | Uso da Máquina |
-| --- | --- |
+| :--: | :--: |
 | Atores | Cliente |
 | Sumário | O cliente irá realizar o uso de uma máquina agendada|
 | Pré-Condições | O cliente deve estar cadastrado na plataforma, e ter solicitado um agendamento de uma máquina|
