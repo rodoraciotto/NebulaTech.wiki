@@ -30,7 +30,7 @@
 ***
  * [Especificação CSU 001 | Gerenciar Agendamento](https://github.com/rodoraciotto/NebulaTech/wiki/Gerenciar-Agendamento)
  * [Especificação CSU 002 | Disponibilidade de Máquina](https://github.com/rodoraciotto/NebulaTech/wiki/Disponibilidade-de-M%C3%A1quina)
- * [Especificação CSU 001]()
+ * [Especificação CSU 001 | Uso da Máquina](https://github.com/rodoraciotto/NebulaTech/wiki/Uso-da-m%C3%A1quina)
  * [Especificação CSU 001]()
 ***
 Em Breve
