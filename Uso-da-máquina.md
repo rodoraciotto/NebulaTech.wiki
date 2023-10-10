@@ -1,8 +1,9 @@
 Aluno: Gabriel de Souza Scopel
 RA: 22.221.026-2
 ***
-| --- | --- |
+
 | CSU | Uso da Máquina |
+| --- | --- |
 | Atores | Cliente |
 | Sumário | Fornecedor possui é informado os horários em que sua máquina está "alugada" para uso remoto e é notificado quando o cliente começa e termina de usa-la |
 | Pré-Condições | O fornecedor já deve ter cadastrado e ter cadastrado uma máquina  |
