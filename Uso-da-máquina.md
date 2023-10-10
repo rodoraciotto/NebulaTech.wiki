@@ -22,13 +22,12 @@ RA: 22.221.026-2
 8. O sistema deixa a máquina disponível para o próximo agendamento 
 </PRE>
 
-## Fluxo Alternativo ()
+## Fluxo Alternativo (o cliente finalize o uso da máquina antes do horário final)
 <PRE>
-4.1 Caso o cliente finalize o uso da máquina antes do horário final
-4.2 O cliente finaliza o uso da máquina antes do horário final
-4.3 O sistema notifica o fornecedor sobre o fim do uso da máquina 
-4.4 O sistema irá enviar o pagamento ao fornecedor da máquina
-4.5 O sistema deixa a máquina disponível para o próximo agendamento 
+4.1 O cliente finaliza o uso da máquina antes do horário final
+4.2 O sistema notifica o fornecedor sobre o fim do uso da máquina 
+4.3 O sistema irá enviar o pagamento ao fornecedor da máquina
+4.4 O sistema deixa a máquina disponível para o próximo agendamento 
 
 </PRE>
 
