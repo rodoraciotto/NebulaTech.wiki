@@ -1,9 +1,9 @@
 | CSU | Disponibilidade de Máquina|
 | ------------- | ------------- |
 | Atores | Fornecedor |
-| Sumário |  Fornecedor altera os horários disponíveis de sua máquina |
-| Pré-Condições |  O fornecedor já deve ter cadastrado e ter cadastrado uma máquina  |
-| Pós-Condições |  Terá o horário alterado de disponibilidade de sua máquina alterado |
+| Sumário | Fornecedor altera os horários disponíveis de sua máquina |
+| Pré-Condições | O fornecedor já deve ter cadastrado e ter cadastrado uma máquina |
+| Pós-Condições | Terá o horário alterado de disponibilidade de sua máquina alterado |
 
 
 ## Fluxo Principal
