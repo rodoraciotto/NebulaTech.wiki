@@ -4,7 +4,7 @@ RA: 22.221.022-1
 | CSU 003 | Aprovação de Reagendamento |
 | :---: | :---: |
 | Atores | Fornecedor |
-| Sumário | Fornecedor aprova uma solicitação de reagendamento |
+| Sumário | Fornecedor aprova ou não uma solicitação de reagendamento |
 | Pré-Condições | Fornecedor deve estar cadastrado na plataforma e um cliente fez uma solicitação de reagemento de uma máquina do fornecedor |
 | Pós-Condições | O Cliente terá o agendamento marcado com o novo horário, e o antigo horário ficará disponível para novos agendamentos |
 
