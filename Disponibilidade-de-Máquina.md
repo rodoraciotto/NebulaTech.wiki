@@ -1,5 +1,4 @@
 Aluno: Gabriel de Souza Scopel
-
 RA: 22.221.026-2
 ***
 | CSU 004 | Disponibilidade de Máquina|
