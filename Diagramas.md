@@ -32,7 +32,7 @@
 
 ## Editar agendamento
 
-![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/diagramas/EditaAgenda.svg)
+![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/diagramas/EditaAgenda1.svg)
 
 ## Avaliação
 
