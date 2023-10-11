@@ -29,9 +29,9 @@
  * [Dicionário de Dados](https://github.com/rodoraciotto/NebulaTech/wiki/Dicion%C3%A1rio-de-Dados)
 ***
  * [Especificação CSU 001 | Gerenciar Agendamento](https://github.com/rodoraciotto/NebulaTech/wiki/Gerenciar-Agendamento)
- * [Especificação CSU 002 | Disponibilidade de Máquina](https://github.com/rodoraciotto/NebulaTech/wiki/Disponibilidade-de-M%C3%A1quina)
- * [Especificação CSU 001 | Uso da Máquina](https://github.com/rodoraciotto/NebulaTech/wiki/Uso-da-m%C3%A1quina)
- * [Especificação CSU 001]()
+ * [Especificação CSU 004 | Disponibilidade de Máquina](https://github.com/rodoraciotto/NebulaTech/wiki/Disponibilidade-de-M%C3%A1quina)
+ * [Especificação CSU 005 | Uso da Máquina](https://github.com/rodoraciotto/NebulaTech/wiki/Uso-da-m%C3%A1quina)
+ * [Especificação CSU 002 | Aprovação de solicitação de Cancelamento] (https://github.com/rodoraciotto/NebulaTech/wiki/Aprova%C3%A7%C3%A3o-da-Solicita%C3%A7%C3%A3o-de-Cancelamento)
 ***
 Em Breve
 ***
