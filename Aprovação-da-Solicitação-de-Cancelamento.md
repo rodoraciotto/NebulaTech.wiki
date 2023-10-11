@@ -4,7 +4,7 @@ RA: 22.221.022-1
 | CSU 001 | Aprovação da Solicitação de Cancelamento |
 | :---: | :---: |
 | Atores | NebulaTech |
-| Sumário | A NebulaTech  |
+| Sumário | A NebulaTech aprova ou não uma solicitação de cancelamento |
 | Pré-Condições | Um Cliente deve ter solicitado um cancelamento sobre algum agendamento |
 | Pós-Condições | O Cliente não terá mais um agendamento marcado com a máquina, a data e horários que foram cancelados voltam a ficar disponível para novas solicitações de agendamentos. O sistema devolve uma parte do valor pago na solicitação|
 
