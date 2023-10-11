@@ -2,7 +2,7 @@ Aluno: Gabriel de Souza Scopel
 RA: 22.221.026-2
 ***
 
-| CSU | Uso da Máquina |
+| CSU 005 | Uso da Máquina |
 | :--: | :--: |
 | Atores | Cliente |
 | Sumário | O cliente irá realizar o uso de uma máquina agendada|
