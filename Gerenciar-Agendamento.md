@@ -12,9 +12,8 @@ RA: 22.221.022-1
 <PRE>
 1. O Cliente acessa opção de "Agendamento" no sistema do aplicativo.
 2. O Sistema apresenta uma lista das solicitações feitas, mas não concluidas, possuindo data e horário do agendamento, máquina que será utilizada e informações da mesma.
-3. O Sistema permite que o cliente cancela ou reagende a solicitação nas opções.
-4. Caso o Cliente reagende uma solicitação, a máquina ficará agendada na nova data e horário e a data e horário antigo da máquina ficará disponível para novos agendamentos
-5. Caso o Cliente cancele um agendamento, a máquina ficará disponível para novos agendamentos no horário cancelado e o cliente recebe uma parte do valor como reembolso. 
+3. O Sistema permite que o cliente cancela e reagende um agendamento, e também faça uso da máquina nas opções.
+4. Fim do caso de uso
 
 </PRE>
 ## Fluxo Alternativo
