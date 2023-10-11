@@ -19,13 +19,9 @@ RA: 22.221.026-2
 6. O sistema notifica o fornecedor sobre a alteração da disponibilidade
 </PRE>
 
-## Fluxo Alternativo (Máquina sem Disponibilidade)
+## Fluxo Alternativo
 <PRE>
-2.1 Caso a máquina tenha acabado de ser cadastrada ela não terá disponibilidade
-2.2 O sistema informa que a máquina não tem disponibilidade pois é nova no sistema
-2.3 O fornecedor coloca os horários que ficarão disponíveis para agendamento na máquina
-2.4 O sistema altera e salva a nova disponibilidade de máquina
-2.5 O sistema notifica o fornecedor sobre a alteração da disponibilidade
+
 </PRE>
 
 ## Fluxo de Exceção
