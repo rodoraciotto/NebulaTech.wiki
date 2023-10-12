@@ -1,4 +1,4 @@
-| CSU 001 | Gerenciar agendamentos |
+| CSU 007 | Aprovação de Agendamentos |
 | ------------- | ------------- |
 | Atores | Fornecedor |
 | Sumário | Processo onde o fornecedor confirmará a liberação da máquina para o usuário. |
