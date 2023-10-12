@@ -1,6 +1,6 @@
-| CSU 002 | Solicitação |
+| CSU 002 | Solicitação de Agendamento |
 | ------------- | ------------- |
-| Atores | Cliente |
+| Atores | Cliente | Fornecedor |
 | Sumário | Processo onde o cliente solicita o agendamento da máquina  selecionada|
 | Pré-Condições | Cliente deve ter acesso a uma conta e os fornecedores precisam ter cadastrados todas as máquinas disponíveis para uso. |
 | Pós-Condições | Após a solicitação do cliente ser aceita pelo fornecedor, o sistema precisará fornecer o acesso da máquina escolhida para o cliente poder utiliza-la, ele conseguirá ter acesso completo a máquina, somente pelo período contratado. |
