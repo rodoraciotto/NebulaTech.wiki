@@ -14,8 +14,6 @@
 
 ## Fluxo Alternativo
 <PRE>
-1.1 a
-2.1 a
 </PRE>
 
 ## Fluxo de Exceção
