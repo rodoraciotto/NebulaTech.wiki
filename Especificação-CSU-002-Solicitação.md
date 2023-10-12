@@ -1,7 +1,7 @@
 | CSU 002 | Solicitação |
 | ------------- | ------------- |
 | Atores | Cliente |
-| Sumário | Processo onde o cliente solicita máquina  |
+| Sumário | Processo onde o cliente solicita o agendamento da máquina  selecionada|
 | Pré-Condições | Cliente deve ter acesso a uma conta e os fornecedores precisam ter cadastrados todas as máquinas disponíveis para uso. |
 | Pós-Condições | Após a solicitação do cliente ser aceita pelo fornecedor, o sistema precisará fornecer o acesso da máquina escolhida para o cliente poder utiliza-la, ele conseguirá ter acesso completo a máquina, somente pelo período contratado. |
 
@@ -9,10 +9,11 @@
 <PRE>
 1. O usuário deve acessar o NebulaTech buscando alugar um computador.
 2. O usuário entra na tela de solicitação de máquinas para selecionar um computador disponível, de acordo com as especificações de hardware.
-3. O sistema enviará uma notificação ao fornecedor da máquina informando a solicitação de um usuário.
-4. Com o aceite do fornecedor, o sistema solicita o pagamento do cliente.
-5. O sistema registra o pagamento.
-6. O usuário solicitante conseguirá utilizar o computador seleciondado pelo tempo contratado.
+3. O usuário selecionará o período que pretende utilizar a máquina selecionada.
+4. O sistema enviará uma notificação ao fornecedor da máquina informando a solicitação do usuário.
+5. Com o aceite do fornecedor, o sistema solicita o pagamento do cliente.
+6. O sistema registra o pagamento.
+7. O usuário solicitante conseguirá utilizar o computador seleciodado pelo tempo contratado.
 </PRE>
 
 ## Fluxo Alternativo
