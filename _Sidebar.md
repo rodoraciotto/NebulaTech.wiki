@@ -33,6 +33,9 @@
  * [Especificação CSU 003 | Aprovação de Reagendamento](https://github.com/rodoraciotto/NebulaTech/wiki/Aprova%C3%A7%C3%A3o-de-Reagendamento)
  * [Especificação CSU 004 | Disponibilidade de Máquina](https://github.com/rodoraciotto/NebulaTech/wiki/Disponibilidade-de-M%C3%A1quina)
  * [Especificação CSU 005 | Uso da Máquina](https://github.com/rodoraciotto/NebulaTech/wiki/Uso-da-m%C3%A1quina)
+ * [Especificação CSU 006 | Solicitação de Agendamento](https://github.com/rodoraciotto/NebulaTech/wiki/Especifica%C3%A7%C3%A3o-CSU-006-Solicita%C3%A7%C3%A3o-de-Agendamento)
+ * [Especificação CSU 007 | Aprovação de Agendamento](https://github.com/rodoraciotto/NebulaTech/wiki/Especifica%C3%A7%C3%A3o-CSU-007-Aprova%C3%A7%C3%A3o-de-Agendamento) 
+ * [Especificação CSU 008 | Pagamento](https://github.com/rodoraciotto/NebulaTech/wiki/Especifica%C3%A7%C3%A3o-CSU-008-Pagamento)
 
 ***
 Em Breve
