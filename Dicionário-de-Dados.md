@@ -17,6 +17,6 @@
 | CSU 004 | Disponibilidade da Máquina  | Fornecedor | O fornecedor informa quais horários sua máquina cadastrada estará disponível para uso |
 | CSU 005 | Uso da Máquina | Cliente | O lciente fará o uso de uma máquina agendada |
 | CSU 006 | Solicitação de agendamento | Cliente | O cliente solicita um agendamento de uma máquina |
-| CSU 007 | Aprovação de Agendamento  | Fornecedor | O fornecedor aprova um pedido de agendamento de uma de susa máquinas |
+| CSU 007 | Aprovação de Agendamento  | Fornecedor | O fornecedor aprova ou não um pedido de agendamento de uma de suas máquinas |
 | CSU 008 | Pagamento | Cliente | O cliente efetua o pagamento de um agendamento solicitado |
 
