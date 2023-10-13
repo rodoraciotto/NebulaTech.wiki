@@ -1,21 +1,22 @@
 ## Atores do Sistema
 
 | Ator  | Descrição |
-| ------------- | ------------- |
-| Cliente | O cliente é uma pessoa que deseja agendar um horário para utilizar um computador remotamente. Ele pode selecionar a máquina e um horário disponível para utiliza-la, editar e cancelar esse agendamento. Além disso ele pode avaliar os serviços usados anteriormente |
-| Fornecedor  | O fornecedor é o proprietário da máquina, responsável por cadastrar os dados pertinentes a máquina, como: configuração da cpu e agenda disponível. Ele também é capaz de avaliar os últimos clientes   |
+| :-------------: | :-------------: |
+| Cliente | Usuário que usará o sistema para solicitar um agendamento e uso de máquina |
+| Fornecedor  | Usuário que cadastram máquinas no sistema para disponibilizar o uso |
+| NebulaTech | Funcionário da NebulaTech analisa solicitação de cancelamento de agendamento |
 
 ## Casos de Uso
 
 | Caso  | Processo | Ator | Descrição |
-| ------------- | ------------- | ------------- | ------------- |
-| CSU 001 | Cadastro | Cliente/Fornecedor | Os autores se cadastram na plataforma para que possam utilizar seus serviços |
-| CSU 002 | Solicitação | Cliente | O cliente solicita as máquinas disponíveis em uma determinada data e horário para que possa ser utilizada |
-| CSU 003 | Avalia Cliente  | Fornecedor  | O fornecedor avalia o cliente que utilizou sua máquina |
-| CSU 004 | Edição de Máquina  | Fornecedor | O Fornecedor edita as configurações de máquinas já cadastradas |
-| CSU 005 | Avaliação Máquina  | Cliente | O cliente da uma nota para a máquina que utilizou |
-| CSU 006 | Disponibilidade da Máquina | Fornecedor | O fornecedor informa quais horários a máquina estará disponível para uso externo |
-| CSU 007 | Cadastrar Máquina | Fornecedor | O Fornecedor cadastra uma máquina que poderá ser solicitada por um usuário |
-| CSU 008 | Cancelar Agendamento  | Cliente | O cliente pode pedir um cancelamento de agendamento feito previamente, no qual a será avaliado e, caso seja efetuado o cancelamento, o cliente será ressarcido |
-| CSU 009 | Editar Agendamento  | Cliente | O cliente pode editar um agendamento feito previamente, no qual o fornecedor deverá concordar com a edição |
+| :-------------: | :-------------: | :-------------: | :-------------: |
+| CSU 000 | Cadastro | Cliente/Fornecedor | Os autores se cadastram na plataforma para que possam utilizar seus serviços |
+| CSU 001 | Gerenciar Agendamento | Cliente | O cliente gerencia seus agendamentos aprovados que ainda não fizeram o uso da máquina |
+| CSU 002 | Aprovação de solicitação de cancelamento | NebulaTech | A Nebula verifica o motivo de um pedido de cancelamento de agendamento, depois aprova ou não o pedido |
+| CSU 003 | Aprovação de Reagendamento  | Fornecedor | O fornecedor aprova ou não um pedido de reagendamento  |
+| CSU 004 | Disponibilidade da Máquina  | Fornecedor | O fornecedor informa quais horários sua máquina cadastrada estará disponível para uso |
+| CSU 005 | Uso da Máquina | Cliente | O lciente fará o uso de uma máquina agendada |
+| CSU 006 | Solicitação de agendamento | Cliente | O cliente solicita um agendamento de uma máquina |
+| CSU 007 | Aprovação de Agendamento  | Fornecedor | O fornecedor aprova um pedido de agendamento de uma de susa máquinas |
+| CSU 008 | Pagamento | Cliente | O cliente efetua o pagamento de um agendamento solicitado |
 
