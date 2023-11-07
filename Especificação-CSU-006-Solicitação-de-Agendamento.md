@@ -13,7 +13,7 @@
 4. O sistema enviará uma notificação ao fornecedor da máquina informando a solicitação do usuário.
 5. Com o aceite do fornecedor, o sistema solicita o pagamento do cliente.
 6. O sistema registra o pagamento.
-7. O usuário solicitante conseguirá utilizar o computador seleciodado pelo tempo contratado.
+7. O usuário solicitante conseguirá utilizar o computador selecionado pelo tempo contratado.
 </PRE>
 
 ## Fluxo Alternativo
