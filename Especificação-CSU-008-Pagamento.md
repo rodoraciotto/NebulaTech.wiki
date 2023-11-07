@@ -1,4 +1,4 @@
-| CSU 007 | Pagamento |
+| CSU 008 | Pagamento |
 | ------------- | ------------- |
 | Atores | Cliente e Nebulatech |
 | Sumário | Processo onde o cliente escolherá a forma de pagamento e confirmará o pagamento do serviço. |
