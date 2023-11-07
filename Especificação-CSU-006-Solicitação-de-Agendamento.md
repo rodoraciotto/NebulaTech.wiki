@@ -1,4 +1,4 @@
-| CSU 002 | Solicitação de Agendamento |
+| CSU 006 | Solicitação de Agendamento |
 | ------------- | ------------- |
 | Atores | Cliente e Fornecedor||
 | Sumário | Processo onde o cliente solicita o agendamento da máquina  selecionada|
