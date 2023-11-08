@@ -38,5 +38,5 @@
  * [Especificação CSU 008 | Pagamento](https://github.com/rodoraciotto/NebulaTech/wiki/Especifica%C3%A7%C3%A3o-CSU-008-Pagamento)
 
 ***
-Em Breve
+ * [Diagram de Domínio](https://github.com/rodoraciotto/NebulaTech/wiki/Diagrama-de-Dom%C3%ADnio)
 ***
