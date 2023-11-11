@@ -8,7 +8,8 @@ Rodrigo Moreira Doraciotto     RA: 22.221.022-1
 
 # Dicionário do Domínio
 
-### Classe Usuário
+###  Classe Usuário
+A Classe Usuário é responsável por armazenar as informações de cada usuário.
 | Atributos | Descrição |
 | :---: | :---: |
 | Nome | Nome do usuário |
@@ -16,3 +17,4 @@ Rodrigo Moreira Doraciotto     RA: 22.221.022-1
 | Email | Email cadastrado do usuário |
 | Telefone | Telefone cadastrado do usuário |
 | Qtd_Máquinas| Quantidade de máquinas que o fornecedor cadastrou |
+
