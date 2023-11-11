@@ -8,7 +8,7 @@ Rodrigo Moreira Doraciotto     RA: 22.221.022-1
 
 # Dicionário do Domínio
 
-## Usuário
+### Classe Usuário
 | Atributos | Descrição |
 | :---: | :---: |
 | Nome | Nome do usuário |
