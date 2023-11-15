@@ -11,6 +11,9 @@ RA: 22.221.034-6
 
 ![NebulaCSU6](https://github.com/rodoraciotto/NebulaTech/assets/94204210/54ea4bec-6652-489f-8d74-cc905ee568b3)
 
+<img width="650" alt="CSU6" src="https://github.com/rodoraciotto/NebulaTech/assets/94204210/4fba1719-acad-4f62-a534-09275de31093">
+
+
 ***
 | CSU 007 | Aprovação de Agendamentos |
 | ------------- | ------------- |
