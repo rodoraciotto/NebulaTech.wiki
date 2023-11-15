@@ -18,3 +18,6 @@ RA: 22.221.034-6
 | Sumário | Processo onde o fornecedor confirmará a liberação da máquina para o usuário. |
 | Pré-Condições |  O usuário solicitante precisará ter realizado uma solicitação de agendamento através do NebulaTech.  |
 | Pós-Condições |  O usuário irá realizar o pagamento do serviço.  |
+
+<img width="605" alt="CSU7" src="https://github.com/rodoraciotto/NebulaTech/assets/94204210/2debe61d-8783-4bda-8e60-7e0240060b41">
+
