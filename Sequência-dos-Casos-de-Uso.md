@@ -21,3 +21,10 @@ RA: 22.221.034-6
 
 <img width="605" alt="CSU7" src="https://github.com/rodoraciotto/NebulaTech/assets/94204210/2debe61d-8783-4bda-8e60-7e0240060b41">
 
+***
+| CSU 008 | Pagamento |
+| ------------- | ------------- |
+| Atores | Cliente e Nebulatech |
+| Sumário | Processo onde o cliente escolherá a forma de pagamento e confirmará o pagamento do serviço. |
+| Pré-Condições |  O fornecedor precisará ter confirmado uma solicitação de agendamento através do NebulaTech.  |
+| Pós-Condições |  O usuário conseguirá utilizar a máquina selecionada pelo tempo contratado.  |
