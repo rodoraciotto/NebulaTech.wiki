@@ -11,7 +11,7 @@ RA: 22.221.034-6
 
 ![NebulaCSU6](https://github.com/rodoraciotto/NebulaTech/assets/94204210/54ea4bec-6652-489f-8d74-cc905ee568b3)
 
-
+***
 | CSU 007 | Aprovação de Agendamentos |
 | ------------- | ------------- |
 | Atores | Fornecedor |
@@ -28,3 +28,5 @@ RA: 22.221.034-6
 | Sumário | Processo onde o cliente escolherá a forma de pagamento e confirmará o pagamento do serviço. |
 | Pré-Condições |  O fornecedor precisará ter confirmado uma solicitação de agendamento através do NebulaTech.  |
 | Pós-Condições |  O usuário conseguirá utilizar a máquina selecionada pelo tempo contratado.  |
+
+<img width="536" alt="CSU8" src="https://github.com/rodoraciotto/NebulaTech/assets/94204210/a4a8f2f5-d421-4b83-98c0-12c8ed4c7521">
