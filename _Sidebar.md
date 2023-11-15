@@ -40,3 +40,7 @@
 ***
  * [Diagrama de Domínio](https://github.com/rodoraciotto/NebulaTech/wiki/Diagrama-de-Dom%C3%ADnio)
 ***
+
+***
+ * [Sequência dos Casos de Uso](https://github.com/rodoraciotto/NebulaTech/wiki/)
+***
