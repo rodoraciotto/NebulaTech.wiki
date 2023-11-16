@@ -10,17 +10,17 @@ RA: 22.221.034-6
 
 ## Fluxo Principal
 <PRE>
-1. A NebulaTech requisitará o pagamento do serviço ao solicitante.
-2. O usuário solicitante irá escolher a forma de pagamento e irá concluir o pagamento.
-3. A NebulaTech irá registrar o pagamento e o serviço.
-4. O usuário solicitante terá a máquina selecionada disponível para uso durante o período contratado.
+1. Sistema informa aprovação de agendamento ao cliente.
+2. Sistema solicita pagamento e mostra formas de pagamento disponíveis.
+3. O cliente irá escolher a forma de pagamento
+4. Cliente irá efetuar pagamento.
+5. Sistema registrará pagamento.
+6. Sistema irá separar os valores de pagamento para o NebulaTech o fornecedor.
+7. Sistema realiza o agendamento da máquina escolhida pelo clinte.
+8. Sistema notifica o cliente sobre a confirmação do pagamento e do agendamento realizado.
 </PRE>
 
 ## Fluxo Alternativo
-<PRE>
-</PRE>
-
-## Fluxo de Exceção
 <PRE>
 2.1 O pagamento foi recusado, o usuário deverá escolher outra forma de pagamento.
 </PRE>
