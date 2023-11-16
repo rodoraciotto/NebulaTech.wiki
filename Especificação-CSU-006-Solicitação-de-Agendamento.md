@@ -11,19 +11,11 @@ RA: 22.221.034-6
 ## Fluxo Principal
 <PRE>
 1. O usuário deve acessar o NebulaTech buscando alugar um computador.
-2. O usuário entra na tela de solicitação de máquinas para selecionar um computador disponível, de acordo com as especificações de hardware.
-3. O usuário selecionará o período que pretende utilizar a máquina selecionada.
-4. O sistema enviará uma notificação ao fornecedor da máquina informando a solicitação do usuário.
-5. Com o aceite do fornecedor, o sistema solicita o pagamento do cliente.
-6. O sistema registra o pagamento.
-7. O usuário solicitante conseguirá utilizar o computador selecionado pelo tempo contratado.
+2. O usuário entra na tela de solicitação de máquinas e escolhe o hardware e período que pretende utilizar um computador.
+3. O sistema mostra máquinas disponíveis com base filtro de hardware e datas.
+4. Usuário escolhe uma máquina dentre todas as disponíveis.
+5. Sistema envia notificação de agendamento para o fornecedor.
 </PRE>
 
-## Fluxo Alternativo
-<PRE>
-</PRE>
 
-## Fluxo de Exceção
-<PRE>
-4.1 O Fornecedor rejeita a solicitação do cliente, sendo assim, o cliente precisará escolher outra máquina para solicitar.
-</PRE>
+
