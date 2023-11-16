@@ -1,4 +1,4 @@
-![home.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/home.png)
+![home.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/home1.png)
 ![solicita.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/solicita.png)
 ![máquinasDisp.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/image.png)
 ![aguarda.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/aguardaSoliC.png)
