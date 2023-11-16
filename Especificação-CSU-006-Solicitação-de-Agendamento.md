@@ -10,10 +10,10 @@ RA: 22.221.034-6
 
 ## Fluxo Principal
 <PRE>
-1. O usuário deve acessar o NebulaTech buscando alugar um computador.
-2. O usuário entra na tela de solicitação de máquinas e escolhe o hardware e período que pretende utilizar um computador.
+1. O Cliente deve acessar o NebulaTech buscando alugar um computador.
+2. O Cliente entra na tela de solicitação de máquinas e escolhe o hardware e período que pretende utilizar um computador.
 3. O sistema mostra máquinas disponíveis com base filtro de hardware e datas.
-4. Usuário escolhe uma máquina dentre todas as disponíveis.
+4. Cliente escolhe uma máquina dentre todas as disponíveis.
 5. Sistema envia notificação de agendamento para o fornecedor.
 </PRE>
 
