@@ -10,16 +10,14 @@ RA: 22.221.034-6
 
 ## Fluxo Principal
 <PRE>
-1. NebulaTech enviará uma notificação ao fornecedor referente a uma solicitação de agendamento
-2. Fornecedor irá verificar o pedido do usuário do solicitante e poderá confirmar ou negar o pedido de agendamento.
-3. Confirmando a solicitação, o usuário solicitante será levado a tela de pagamento.
+1. Fornecedor recebe notificação da solicitação de agendamento de uma máquina.
+2. Fornecedor irá verificar aprovar o pedido de agendamento.
+3. Sistema irá notificar o cliente sobre aprovação do agendamento.
 </PRE>
 
 ## Fluxo Alternativo
 <PRE>
-</PRE>
-
-## Fluxo de Exceção
-<PRE>
-2.1 O Fornecedor rejeita a solicitação do cliente, sendo assim, o cliente precisará escolher outra máquina para solicitar.
+2.1 O Fornecedor rejeita a solicitação do cliente
+3.1 Sistema irá notificar o cliente sobre rejeição do agendamento.
+3.2 O Sistema mostrará outras máquinas disponíveis para o cliente com base os filtros selecionados anteriormente.
 </PRE>
