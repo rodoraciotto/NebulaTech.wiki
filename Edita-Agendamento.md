@@ -1,4 +1,4 @@
-![home.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/home.png)
+![home.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/home1.png)
 ## Para editar o agendamento, basta clicar no icone de lápis na máquina na qual deseja-se reagendar
 ![agendamento1.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/agendamento1.png)
 ![editagenda.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/prototipo/editagenda.png)
