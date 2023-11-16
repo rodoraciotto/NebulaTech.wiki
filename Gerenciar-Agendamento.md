@@ -21,7 +21,7 @@ RA: 22.221.022-1
 3.1 O cliente seleciona o agendamento que deseja reagendar
 3.2 O sistema mostra os horários disponíveis para a máquina selecionada
 3.3 O cliente informa a nova data e horário do agendamento
-3.4 O sistema notifica o fornecedor sobre a alteração
+3.4 O sistema notifica o fornecedor sobre o pedido de alteração
 3.5 O sistema notifica o cliente sobre a solicitação de reagendamento
 3.6 Fim do caso de uso
 </PRE>
