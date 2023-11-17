@@ -12,7 +12,7 @@ RA: 22.221.026-2
 
 ## Fluxo Principal
 <PRE>
-1. O cliente acessa os seus agendamentos
+1. O cliente acessa o uso de máquina
 2. O cliente clica para usar a máquina
 3. O sistema notifica o fornecedor sobre o começo do uso da máquina agendada
 4. O cliente usa a máquina até o horário final do seu agendamento
