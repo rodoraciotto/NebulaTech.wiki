@@ -13,7 +13,7 @@ RA: 22.221.022-1
 1. A Nebula recebe o pedido de cancelamento de um agendamento
 2. A NebulaTech aprova o cancelamento do agendamento
 3. O sistema notifica o usuário do cancelamento do agendamento
-4. O sistema desfaz o agendamento marcado
+4. O sistema cancela o agendamento marcado
 5. O sistema notifica o fornecedor do cancelamento do agendamento
 6. O sistema ressarce uma parte do pagamento feito ao cliente
 7. Fim do Caso de uso
