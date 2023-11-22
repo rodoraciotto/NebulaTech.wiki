@@ -42,5 +42,6 @@
 ***
 
 ***
- * [Sequência dos Casos de Uso](https://github.com/rodoraciotto/NebulaTech/wiki/Sequência-dos-Casos-de-Uso)
+ * [Sequência dos CSU 001 - 003](https://github.com/rodoraciotto/NebulaTech/wiki/Sequencia-dos-Casos-001-%E2%80%90-003)
+ * [Sequência dos CSU 006 - 008](https://github.com/rodoraciotto/NebulaTech/wiki/Sequência-dos-Casos-de-Uso)
 ***
