@@ -2,3 +2,15 @@ Aluno: Rodrigo Moreira Doraciotto
 RA: 22.221.022-1
 
 ***
+
+## Sequencia de Caso de Uso CSU 001 - Gerenciar Agendamento
+
+![gerenciaagenda.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/gerenciaagenda.png)
+
+## Sequencia de Caso de Uso CSU 002 - Aprovação de solicitação de Cancelamento
+
+![aprovacancela.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/aprovacancela.png)
+
+## Sequencia de Caso de Uso CSU 003 - Aprovação de Reagendamento
+
+![aprovaedita.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/aprovaedita.png)
