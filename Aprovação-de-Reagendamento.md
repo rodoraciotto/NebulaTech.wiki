@@ -10,17 +10,16 @@ RA: 22.221.022-1
 
 ## Fluxo Principal
 <PRE>
-1. O fornecedor recebe o pedido de reagendamento de um máquina
-2. O fornecedor aprova a nova data de agendamento
-3. O sistema notifica o cliente sobre a aprovação do reagendamento
-4. O sistema altera o agendamento para a nova data e horário informado
-5. O sistema altera a disponibilidade da máquina possibilitando a solicitação de um agendamento no antigo horário
-6. Fim do caso de uso
+1. O fornecedor aprova a nova data de agendamento
+2. O sistema notifica o cliente sobre a aprovação do reagendamento
+3. O sistema altera o agendamento para a nova data e horário informado
+4. O sistema altera a disponibilidade da máquina possibilitando a solicitação de um agendamento no antigo horário
+5. Fim do caso de uso
 </PRE>
 ## Fluxo Alternativo (Fornecedor nega o Reagendamento)
 <PRE>
 1.1 O fornecedor nega o novo agendamento
-1.2 O sistema notifica o cliente sobre a a negação do reagendamento
+1.2 O sistema notifica o cliente sobre a negação do reagendamento
 1.3 O sistema mantém o agendamento na data e horário antigo
 1.4 Fim do caso de uso
 </PRE>
