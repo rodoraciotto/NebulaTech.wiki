@@ -10,20 +10,19 @@ RA: 22.221.022-1
 
 ## Fluxo Principal
 <PRE>
-1. A Nebula recebe o pedido de cancelamento de um agendamento
-2. A NebulaTech aprova o cancelamento do agendamento
-3. O sistema notifica o usuário do cancelamento do agendamento
-4. O sistema cancela o agendamento marcado
-5. O sistema notifica o fornecedor do cancelamento do agendamento
-6. O sistema ressarce uma parte do pagamento feito ao cliente
-7. Fim do Caso de uso
+1. A NebulaTech aprova o cancelamento do agendamento
+2. O sistema notifica o usuário do cancelamento do agendamento
+3. O sistema cancela o agendamento marcado
+4. O sistema notifica o fornecedor do cancelamento do agendamento
+5. O sistema ressarce uma parte do pagamento feito ao cliente
+6. Fim do Caso de uso
 </PRE>
 ## Fluxo Alternativo (Pedido de cancelamento negado)
 <PRE>
-2.1 A NebulaTech nega o canecelamento do agendamento
-2.2 O sistema notifica o usuário sobre o não cancelamento do agendamento
-2.3 O sistema mantém o agendamento marcado
-2.4 Fim do Caso de uso
+1.1 A NebulaTech nega o canecelamento do agendamento
+1.2 O sistema notifica o usuário sobre o não cancelamento do agendamento
+1.3 O sistema mantém o agendamento marcado
+1.4 Fim do Caso de uso
 </PRE>
 ## Fluxo de Exceção
 <PRE>
