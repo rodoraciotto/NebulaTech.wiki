@@ -20,10 +20,10 @@ RA: 22.221.022-1
 </PRE>
 ## Fluxo Alternativo (Pedido de cancelamento negado)
 <PRE>
-1.1 A NebulaTech nega o canecelamento do agendamento
-1.2 O sistema notifica o usuário sobre o não cancelamento do agendamento
-1.3 O sistema mantém o agendamento marcado
-1.4 Fim do Caso de uso
+2.1 A NebulaTech nega o canecelamento do agendamento
+2.2 O sistema notifica o usuário sobre o não cancelamento do agendamento
+2.3 O sistema mantém o agendamento marcado
+2.4 Fim do Caso de uso
 </PRE>
 ## Fluxo de Exceção
 <PRE>
