@@ -43,5 +43,5 @@
 ***
  * [Sequência dos CSU 001 - 003](https://github.com/rodoraciotto/NebulaTech/wiki/Sequencia-dos-Casos-001-%E2%80%90-003)
  * [Sequência dos CSU 004 - 005](https://github.com/rodoraciotto/NebulaTech/wiki/Sequencia-dos-Casos-004-%E2%80%90-005)
- * [Sequência dos CSU 006 - 008]
+ * [Sequência dos CSU 006 - 008](https://github.com/rodoraciotto/NebulaTech/wiki/Sequência-de-Caso-de-Uso-006-‐-008)
 ***
