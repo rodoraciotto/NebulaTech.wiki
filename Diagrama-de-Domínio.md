@@ -4,7 +4,7 @@ Murilo Carvalho Povoa     RA: 22.221.034-6
 
 Rodrigo Moreira Doraciotto     RA: 22.221.022-1
 
-![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/Dominio.png)
+![](https://github.com/rodoraciotto/NebulaTech/blob/main/images/dom.png)
 
 # Dicionário do Domínio
 
