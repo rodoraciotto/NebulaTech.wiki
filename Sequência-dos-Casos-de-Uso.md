@@ -8,7 +8,7 @@ RA: 22.221.034-6
 | Pré-Condições | Cliente deve ter acesso a uma conta e os fornecedores precisam ter cadastrados todas as máquinas disponíveis para uso. |
 | Pós-Condições | Após a solicitação do cliente ser aceita pelo fornecedor, o sistema precisará fornecer o acesso da máquina escolhida para o cliente poder utiliza-la, ele conseguirá ter acesso completo a máquina, somente pelo período contratado. |
 
-<img width="650" alt="CSU6" src="https://github.com/rodoraciotto/NebulaTech/assets/94204210/4fba1719-acad-4f62-a534-09275de31093">
+[<img width="650" alt="CSU6" src="https://github.com/rodoraciotto/NebulaTech/assets/94204210/4fba1719-acad-4f62-a534-09275de31093">](https://github.com/rodoraciotto/NebulaTech/blob/main/images/NeSQCSU6.png)
 
 ***
 | CSU 007 | Aprovação de Agendamentos |
