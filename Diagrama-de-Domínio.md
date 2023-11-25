@@ -71,5 +71,5 @@ A Classe Ressarcimento é responsável por armazenar as informações sobre o re
 | Atributos | Descrição |
 | :---: | :---: |
 | StatusRessarcimento | Status do ressarcimento |
-| Data_Estorno | Data em que o estrono foi efetuado |
+| Data_Estorno | Data em que o estorno foi efetuado |
 | Valor_Ressarcido | Parte do valor pago pelo agendamento |
