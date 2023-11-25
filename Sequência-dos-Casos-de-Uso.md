@@ -3,7 +3,7 @@ RA: 22.221.034-6
 ***
 | CSU 006 | Solicitação de Agendamento |
 
-https://github.com/rodoraciotto/NebulaTech/blob/main/images/NeSQCSU6.png?raw=true
+![image](https://github.com/rodoraciotto/NebulaTech/assets/94204210/a7baa032-b2dc-4e54-af05-a1491f06f6cc)
 
 ***
 | CSU 007 | Aprovação de Agendamentos |
