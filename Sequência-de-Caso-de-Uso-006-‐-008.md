@@ -8,9 +8,10 @@ RA: 22.221.034-6
 ***
 ## Sequencia de Caso de Uso CSU 007 - Aprovação de Agendamento
 
-<img width="605" alt="CSU7" src="https://github.com/rodoraciotto/NebulaTech/assets/94204210/2debe61d-8783-4bda-8e60-7e0240060b41">
+![image](https://github.com/rodoraciotto/NebulaTech/assets/94204210/9a4420eb-f095-4862-993f-daff3258dcc1)
+
 
 ***
 ## Sequencia de Caso de Uso CSU 008 - Pagamento 
 
-<img width="536" alt="CSU8" src="https://github.com/rodoraciotto/NebulaTech/assets/94204210/a4a8f2f5-d421-4b83-98c0-12c8ed4c7521">
+![image](https://github.com/rodoraciotto/NebulaTech/assets/94204210/df6c7683-446a-4801-bc9b-6a08366dd854)
