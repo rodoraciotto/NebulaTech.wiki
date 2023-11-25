@@ -64,3 +64,12 @@ A Classe Pagamento é responsável por armazenar as informações do pagamento d
 | Nota Fiscal | Nota Fiscal eletrônica do serviço |
 | Data_Pagamento | Data em que o pagamento foi efetuado |
 | Status | Status dos pagamento |
+
+
+### Classe Ressarcimento
+A Classe Ressarcimento é responsável por armazenar as informações sobre o ressarcimento de um agendamento.
+| Atributos | Descrição |
+| :---: | :---: |
+| StatusRessarcimento | Status do ressarcimento |
+| Data_Estorno | Data em que o estrono foi efetuado |
+| Valor_Ressarcido | Parte do valor pago pelo agendamento |
