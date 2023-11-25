@@ -13,7 +13,7 @@ Veja os protótipos aqui:
 
 ## Sequencia de Caso de Uso CSU 002 - Aprovação de solicitação de Cancelamento
 
-![aprovacancela.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/aprovacancela.png)
+![aprovacancela.png](https://github.com/rodoraciotto/NebulaTech/blob/main/images/aprovacancela1.png)
 
 ## Sequencia de Caso de Uso CSU 003 - Aprovação de Reagendamento
 
